@@ -1,4 +1,4 @@
-[![Uplink peer-to-peer networking · View the latest CI results](https://raw.githubusercontent.com/UplinkMessenger/Uplink/project-status/uplink-p2p.svg)](https://uplinkmessenger.com/tests/?repo=uplink-p2p)
+[![Uplink peer-to-peer networking · View the latest CI results](https://raw.githubusercontent.com/UplinkMessenger/Uplink/project-status/p2p.svg)](https://uplinkmessenger.com/tests/?repo=p2p)
 
 Connect two devices directly over QUIC. A link helper can carry traffic when the direct path fails.
 
