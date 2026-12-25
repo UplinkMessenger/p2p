@@ -1,5 +1,5 @@
 /*
- * The direct network's core (native/p2p; docs/OPEN_NETWORK.md, section 2): the whole C interface.
+ * The direct network's core (native/p2p; docs/network/open-network.md, section 2): the whole C interface.
  *
  * A node is a number. Commands go in as bytes; events come out as messages the library posts to the Dart port the
  * node was made with, through the Dart VM's own Dart_PostCObject: the library never calls into Dart, so it cannot call

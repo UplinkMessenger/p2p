@@ -1,4 +1,4 @@
-//! The direct network's core (docs/OPEN_NETWORK.md, section 2): a node on iroh that offers one thing, framed streams
+//! The direct network's core (docs/network/open-network.md, section 2): a node on iroh that offers one thing, framed streams
 //! to another node by its id on a numbered channel.
 //!
 //! - [`node`]: the node itself, and every rule it keeps.

@@ -1,4 +1,4 @@
-//! The node: one device on the direct network (docs/OPEN_NETWORK.md, section 2; lib/net/p2p/node.dart is what the app
+//! The node: one device on the direct network (docs/network/open-network.md, section 2; lib/net/p2p/node.dart is what the app
 //! holds it by).
 //!
 //! It offers one thing: framed streams to another node by its id, on a numbered channel. A stream is a QUIC

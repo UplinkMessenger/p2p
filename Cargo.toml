@@ -1,4 +1,4 @@
-# The direct network's core (docs/OPEN_NETWORK.md, section 2): a node on iroh that offers one thing, framed streams to
+# The direct network's core (docs/network/open-network.md, section 2): a node on iroh that offers one thing, framed streams to
 # another node by its id on a numbered channel, behind the small C interface in src/ffi.rs (include/ghost_p2p.h).
 # lib/net/p2p/node_ffi.dart is its only caller; README.md says what every function and byte means.
 [package]
